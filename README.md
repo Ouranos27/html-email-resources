@@ -97,6 +97,7 @@ A curated list of useful resources for designers and developers.
 * [TestSubject](http://zurb.com/playground/testsubject)
 * [Mailspice Analytics](https://mailspice.com/)
 * [PutsMail Test Your HTML Emails](https://putsmail.com/)
+* [Emailens](https://emailens.dev/)
 
 
 ## Services
